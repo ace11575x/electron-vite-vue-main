@@ -1,0 +1,9 @@
+<template>
+  <div>
+    <h2>Page 3</h2>
+    <p>This is the content for Page 3.</p>
+  </div>
+</template>
+
+<script setup lang="ts">
+</script>
